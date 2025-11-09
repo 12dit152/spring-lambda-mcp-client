@@ -1,0 +1,16 @@
+spring:
+  ai:
+    mcp:
+      client:
+        toolcallback:
+          enabled: true
+        streamable-http:
+          connections:
+            server1:
+              url: https://mcp.samardash.com/mcp
+    openai:
+      api-key: ${GROQ_API_KEY}
+      base-url: https://api.groq.com/openai
+      chat:
+        options:
+          model: ${GROQ_MODEL:qwen/qwen3-32b}
